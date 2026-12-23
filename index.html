@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sean's Tools - VPM</title>
+<meta name="description" content="Unity tools for VRChat avatars. Add them to VCC or ALCOM.">
+<style>
+:root { --page: #1e1e20; --card: #2a2a2d; --text: #f1f1f3; --quiet: #aeaeb5; --accent: #d12630; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 48px 16px; background: var(--page); color: var(--text); font: 16px/1.65 system-ui, "Yu Gothic UI", "Hiragino Sans", sans-serif; }
+main { max-width: 680px; margin: 0 auto; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 0 0 4px; }
+p { margin: 0 0 12px; }
+.en { color: var(--quiet); font-size: 14.5px; }
+.add { display: inline-block; margin: 12px 0 20px; padding: 12px 24px; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.add:hover { background: #e53e48; }
+a { color: #ff8a91; }
+a:focus-visible, .add:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+code { display: block; padding: 10px 14px; border-radius: 8px; background: var(--card); overflow-wrap: anywhere; user-select: all; }
+section { background: var(--card); border-radius: 12px; padding: 18px 20px; margin-top: 16px; }
+section p:last-child { margin-bottom: 0; }
+.steps { margin: 32px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sean's Tools</h1>
+<p>VRChatアバター制作向けのUnityツールです。無料で使えます。<br><span class="en">Free Unity tools for making VRChat avatars.</span></p>
+<a class="add" href="vcc://vpm/addRepo?url=https%3A%2F%2Fseanb0112.github.io%2Fvpm%2Findex.json">VCC / ALCOMに追加 · Add to VCC / ALCOM</a>
+<p>ボタンが動かない場合は、このURLをリポジトリとして追加してください。<br><span class="en">If the button does nothing, add this address as a repository yourself.</span></p>
+<code>https://seanb0112.github.io/vpm/index.json</code>
+<section>
+<h2>Sean's Hierarchy</h2>
+<p>Hierarchyにビルド前後のパフォーマンスランク、コンポーネントのアイコン、問題の警告、ロックやEditorOnlyのボタンを表示します。<br><span class="en">Performance ranks before and after a build, component icons, warnings, and lock and EditorOnly buttons in the Hierarchy.</span></p>
+</section>
+<section>
+<h2>Sean's Icon Creator</h2>
+<p>アバターの衣装からメニュー用アイコンを作り、Modular AvatarやVRCFuryのトグルに設定します。<br><span class="en">Makes menu icons from an avatar's clothing and sets them on Modular Avatar and VRCFury toggles.</span></p>
+<p><a href="https://seanb0112.booth.pm/items/9457050">BOOTH</a></p>
+</section>
+<section>
+<h2>unitypackage版から乗り換える場合</h2>
+<p>そのまま追加してください。<code style="display:inline;padding:1px 6px">Assets</code> にある古いフォルダーは自動で削除され、保存したアイコンとスタイルはそのまま使えます。<br><span class="en">Already using the unitypackage version? Just add the package. The old folder in Assets is removed for you, and the icons and styles you saved keep working.</span></p>
+</section>
+<p class="en steps">Unity 2022.3.22f1 / 6000.0.67f1. 非公式のツールです。Unofficial, not affiliated with VRChat Inc. 開発には生成AIを使用しています。Generative AI was used in development.</p>
+</main>
+</body>
+</html>
