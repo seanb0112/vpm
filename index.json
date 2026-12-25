@@ -1,50 +1,67 @@
 {
-  "name": "Sean's Tools",
-  "id": "com.seanb0112.vpm",
-  "url": "https://seanb0112.github.io/vpm/index.json",
-  "author": "seanb0112",
   "packages": {
-    "com.seanb0112.hierarchy": {
-      "versions": {
-        "0.5.0": {
-          "version": "0.5.0",
-          "legacyFolders": {
-            "Assets\\SeansHierarchy": "6a15e2db41dd5d349b82fcf3ef89fea2"
-          },
-          "displayName": "Sean's Hierarchy",
-          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.hierarchy-0.5.0.zip",
-          "vpmDependencies": {},
-          "zipSHA256": "51ac2167151dae427bb7000a61bee023a8cf841318491e008bcded34dd0b91be",
-          "description": "Makes Unity's Hierarchy clearer and quicker to use for VRChat avatars: performance ranks before and after a build, component icons, warnings, locks and EditorOnly buttons.",
-          "author": {
-            "name": "seanb0112",
-            "url": "https://seanb0112.booth.pm/"
-          },
-          "name": "com.seanb0112.hierarchy",
-          "unity": "2022.3"
-        }
-      }
-    },
     "com.seanb0112.icon-creator": {
       "versions": {
         "1.1.0": {
+          "zipSHA256": "102d45aded690e840b7c134cbb640620a1263f7b8844c4cf5ea044a4c6794dc1",
           "version": "1.1.0",
+          "name": "com.seanb0112.icon-creator",
           "legacyFolders": {
             "Assets\\SeansIconCreator": "00a2a9e146dd4474889493e5dd8a1805"
           },
-          "displayName": "Sean's Icon Creator",
-          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.1.0.zip",
-          "vpmDependencies": {},
-          "zipSHA256": "102d45aded690e840b7c134cbb640620a1263f7b8844c4cf5ea044a4c6794dc1",
           "description": "Makes VRChat menu icons from the clothing on an avatar and can set them on Modular Avatar and VRCFury toggles.",
+          "displayName": "Sean's Icon Creator",
+          "vpmDependencies": {},
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.1.0.zip",
           "author": {
             "name": "seanb0112",
             "url": "https://seanb0112.booth.pm/items/9457050"
           },
+          "unity": "2022.3"
+        },
+        "1.2.0": {
+          "version": "1.2.0",
+          "author": {
+            "name": "seanb0112",
+            "url": "https://seanb0112.booth.pm/items/9457050"
+          },
+          "zipSHA256": "baf89b8da6cedd76742c1ac45aae4064aaf7f5032b84c4e0c32e6587cc4d15a7",
+          "displayName": "Sean's Icon Creator",
+          "description": "Makes VRChat menu icons from the clothing on an avatar and can set them on Modular Avatar and VRCFury toggles.",
+          "unity": "2022.3",
+          "legacyFolders": {
+            "Assets\\SeansIconCreator": "00a2a9e146dd4474889493e5dd8a1805"
+          },
+          "vpmDependencies": {},
           "name": "com.seanb0112.icon-creator",
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.2.0.zip"
+        }
+      }
+    },
+    "com.seanb0112.hierarchy": {
+      "versions": {
+        "0.5.0": {
+          "zipSHA256": "51ac2167151dae427bb7000a61bee023a8cf841318491e008bcded34dd0b91be",
+          "version": "0.5.0",
+          "name": "com.seanb0112.hierarchy",
+          "legacyFolders": {
+            "Assets\\SeansHierarchy": "6a15e2db41dd5d349b82fcf3ef89fea2"
+          },
+          "description": "Makes Unity's Hierarchy clearer and quicker to use for VRChat avatars: performance ranks before and after a build, component icons, warnings, locks and EditorOnly buttons.",
+          "displayName": "Sean's Hierarchy",
+          "vpmDependencies": {},
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.hierarchy-0.5.0.zip",
+          "author": {
+            "name": "seanb0112",
+            "url": "https://seanb0112.booth.pm/"
+          },
           "unity": "2022.3"
         }
       }
     }
-  }
+  },
+  "url": "https://seanb0112.github.io/vpm/index.json",
+  "name": "Sean's Tools",
+  "author": "seanb0112",
+  "id": "com.seanb0112.vpm"
 }
