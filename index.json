@@ -1,67 +1,84 @@
 {
   "packages": {
-    "com.seanb0112.icon-creator": {
-      "versions": {
-        "1.1.0": {
-          "zipSHA256": "102d45aded690e840b7c134cbb640620a1263f7b8844c4cf5ea044a4c6794dc1",
-          "version": "1.1.0",
-          "name": "com.seanb0112.icon-creator",
-          "legacyFolders": {
-            "Assets\\SeansIconCreator": "00a2a9e146dd4474889493e5dd8a1805"
-          },
-          "description": "Makes VRChat menu icons from the clothing on an avatar and can set them on Modular Avatar and VRCFury toggles.",
-          "displayName": "Sean's Icon Creator",
-          "vpmDependencies": {},
-          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.1.0.zip",
-          "author": {
-            "name": "seanb0112",
-            "url": "https://seanb0112.booth.pm/items/9457050"
-          },
-          "unity": "2022.3"
-        },
-        "1.2.0": {
-          "version": "1.2.0",
-          "author": {
-            "name": "seanb0112",
-            "url": "https://seanb0112.booth.pm/items/9457050"
-          },
-          "zipSHA256": "baf89b8da6cedd76742c1ac45aae4064aaf7f5032b84c4e0c32e6587cc4d15a7",
-          "displayName": "Sean's Icon Creator",
-          "description": "Makes VRChat menu icons from the clothing on an avatar and can set them on Modular Avatar and VRCFury toggles.",
-          "unity": "2022.3",
-          "legacyFolders": {
-            "Assets\\SeansIconCreator": "00a2a9e146dd4474889493e5dd8a1805"
-          },
-          "vpmDependencies": {},
-          "name": "com.seanb0112.icon-creator",
-          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.2.0.zip"
-        }
-      }
-    },
     "com.seanb0112.hierarchy": {
       "versions": {
-        "0.5.0": {
-          "zipSHA256": "51ac2167151dae427bb7000a61bee023a8cf841318491e008bcded34dd0b91be",
-          "version": "0.5.0",
-          "name": "com.seanb0112.hierarchy",
+        "0.6.0": {
+          "version": "0.6.0",
           "legacyFolders": {
             "Assets\\SeansHierarchy": "6a15e2db41dd5d349b82fcf3ef89fea2"
           },
           "description": "Makes Unity's Hierarchy clearer and quicker to use for VRChat avatars: performance ranks before and after a build, component icons, warnings, locks and EditorOnly buttons.",
-          "displayName": "Sean's Hierarchy",
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.hierarchy-0.6.0.zip",
+          "name": "com.seanb0112.hierarchy",
           "vpmDependencies": {},
-          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.hierarchy-0.5.0.zip",
+          "unity": "2022.3",
+          "zipSHA256": "b722066fa3518dffae52dbcd8859d82792137d92ac10211c471d523c82e0ebcd",
           "author": {
-            "name": "seanb0112",
-            "url": "https://seanb0112.booth.pm/"
+            "url": "https://seanb0112.booth.pm/items/9493270",
+            "name": "seanb0112"
           },
-          "unity": "2022.3"
+          "displayName": "Sean's Hierarchy"
+        },
+        "0.5.0": {
+          "displayName": "Sean's Hierarchy",
+          "description": "Makes Unity's Hierarchy clearer and quicker to use for VRChat avatars: performance ranks before and after a build, component icons, warnings, locks and EditorOnly buttons.",
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.hierarchy-0.5.0.zip",
+          "version": "0.5.0",
+          "name": "com.seanb0112.hierarchy",
+          "vpmDependencies": {},
+          "zipSHA256": "51ac2167151dae427bb7000a61bee023a8cf841318491e008bcded34dd0b91be",
+          "legacyFolders": {
+            "Assets\\SeansHierarchy": "6a15e2db41dd5d349b82fcf3ef89fea2"
+          },
+          "unity": "2022.3",
+          "author": {
+            "url": "https://seanb0112.booth.pm/",
+            "name": "seanb0112"
+          }
+        }
+      }
+    },
+    "com.seanb0112.icon-creator": {
+      "versions": {
+        "1.2.0": {
+          "displayName": "Sean's Icon Creator",
+          "description": "Makes VRChat menu icons from the clothing on an avatar and can set them on Modular Avatar and VRCFury toggles.",
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.2.0.zip",
+          "version": "1.2.0",
+          "name": "com.seanb0112.icon-creator",
+          "unity": "2022.3",
+          "zipSHA256": "baf89b8da6cedd76742c1ac45aae4064aaf7f5032b84c4e0c32e6587cc4d15a7",
+          "author": {
+            "url": "https://seanb0112.booth.pm/items/9457050",
+            "name": "seanb0112"
+          },
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets\\SeansIconCreator": "00a2a9e146dd4474889493e5dd8a1805"
+          }
+        },
+        "1.1.0": {
+          "displayName": "Sean's Icon Creator",
+          "description": "Makes VRChat menu icons from the clothing on an avatar and can set them on Modular Avatar and VRCFury toggles.",
+          "url": "https://seanb0112.github.io/vpm/packages/com.seanb0112.icon-creator-1.1.0.zip",
+          "version": "1.1.0",
+          "name": "com.seanb0112.icon-creator",
+          "vpmDependencies": {},
+          "zipSHA256": "102d45aded690e840b7c134cbb640620a1263f7b8844c4cf5ea044a4c6794dc1",
+          "legacyFolders": {
+            "Assets\\SeansIconCreator": "00a2a9e146dd4474889493e5dd8a1805"
+          },
+          "unity": "2022.3",
+          "author": {
+            "url": "https://seanb0112.booth.pm/items/9457050",
+            "name": "seanb0112"
+          }
         }
       }
     }
   },
   "url": "https://seanb0112.github.io/vpm/index.json",
-  "name": "Sean's Tools",
   "author": "seanb0112",
-  "id": "com.seanb0112.vpm"
+  "id": "com.seanb0112.vpm",
+  "name": "Sean's Tools"
 }
